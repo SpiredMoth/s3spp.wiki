@@ -66,7 +66,7 @@ If you still would rather have fewer purchases to keep track of, the following i
 
 <a id="march-2013"></a>
 <details>
-<summary>March 2013 Compilation -- 1483 / 3218 SP (54% off)</summary>
+<summary>March 2013 Compilation -- ~1483 / 3218 SP (54% off)</summary>
 
 - DD #215: Doric Column Fence (12/31)
 - DD #358: Ancient Mosaic Rug (13/42)
