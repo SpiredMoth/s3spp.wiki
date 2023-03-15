@@ -19,17 +19,29 @@ This page lists the cheapest paths towards purchasing sets from The Sims 3 Store
     - [Animals Abound Cascade](#animals-abound-cascade)
 
 
+> ## Work-in-Progress
+> This list is still a **WORK IN PROGRESS!** While all of the small [Sets](#sets) have been completed, many of the [combo sets](#combo-sets) and [Compilations](#compilations) as well as all of the [Featured Looks](#featured-looks) still need to be done. As they get checked, the cheapest path(s) of smaller sets may change.
+> ?
+> Since this is taking me a while to work through all the sets, I decided to release my CYS Calculator and MMaO Checker as a publicly editable spreadsheet [here](https://docs.google.com/spreadsheets/d/1IxXQsppQ9PzpfIhb-LQh3lm1J9XdPPXr1KO5gtN4K3M/edit?usp=sharing). With this spreadsheet, users can chart their own cheap path(s) to owning any set and avoid deceptively bad MMaO offers.
+
 ## Notes <!-- omit in toc -->
 For all listings on this page:
 - Any price preceded by a tilde (`~`) have not been confirmed through observation. They are estimates made by plugging values into a calculator according to the CYS formula
 - All paths assume that you own nothing from the set already. If you own something not listed in the set's suggested path then there is potentially an alternative path that you could follow
 - Better prices can be achieved through use of the [Make Me an Offer Machine](https://store.thesims3.com/makemeanoffer.html) (not all deals it offers are worth it though) or from receiving gifts from others.
 
-> ## Work-in-Progress
-> This list is still a **WORK IN PROGRESS!** While all of the small [Sets](#sets) have been completed, many of the [combo sets](#combo-sets) and [Compilations](#compilations) as well as all of the [Featured Looks](#featured-looks) still need to be done. As they get checked, the cheapest path(s) of smaller sets may change.
-
 ## Compilations
-The Sims 3 Store labels some larger sets as Compilations. These compilations are collections of a bunch of items from multiple sets that share a common theme or were released within a certain time frame. Most contain at least 1 other smaller set, and a few even contain an entire [Venue](#venues)
+The Sims 3 Store labels some larger sets as Compilations. These compilations are collections of a bunch of items from multiple sets that share a common theme or were released within a certain time frame. Most contain at least 1 other smaller set, and a few even contain an entire [Venue](#venues).
+
+<a id="go-all-in"></a>
+<details>
+<summary>Go All In Compilation -- ~413 / 3400 SP (88% off)</summary>
+
+- DD #431: Ace in the Palm (13/46)
+- DD #010: Viva Las Vegas Living (~400/493)
+- DD #148: Go All In Compilation (~0/986)
+    - also works for DD #321 (~0/1360)
+</details>
 
 <a id="#island-escape"></a>
 <details>
@@ -64,6 +76,54 @@ If you still would rather have fewer purchases to keep track of, the following i
 - DD #833: Island Escape Compilation (0/696)
 </details>
 
+<a id="kids-2010"></a>
+<details>
+<summary>Kids! 2010 -- 382 / 4950 SP (92% off)</summary>
+
+Through the *Animals Abound Cascade* it is possible to obtain this compilation for only **382 SP** -- a whopping *92% savings*.
+
+Without the Cascade, the cheapest path to owning this compilation comes to **~999 SP** (80% off).
+
+> ## Didn't Get the Cascade?
+> If you try for the cascade and come to own **Animals Abound Playground - Outdoor Fun** but fail to trigger it, you'll still follow the below path but skip DD #293 and have a CYS for *Tip Top Toddler Collection* of ~0, resulting in a total cost for **Kids! 2010** of **~978 SP** (80% off).
+
+- DD #125: Blooming Flower Door (50/84)
+- DD #174: Anna's Living Chair (32/90)
+- DD #293: Fuzzy Friends Lamp Post (7/25)
+- DD #300: Popsicle Ceiling Light (11/28)
+- DD #349: Playground High Chair (30/83)
+- DD #383: Doorway to Adventures (55/99)
+- DD #387: Playground Toy Chest (44/99)
+- DD #421: Peter's Safari Mobile (7/25)
+- DD #429: II-Stand Corkboard (10/28)
+- DD #505: Ultramodern End Table by D. Kyle (18/55)
+- DD #508: Playground Dresser (40/68)
+- DD #523: Banana Jeff's Wall Mirror (19/75)
+- DD #581: The Happy Elephant (10/25)
+- DD #655: Blooming Flower Arch (45/61)
+- DD #700: Very Beary Towel Holder (10/25)
+- DD #730: Animal Friends Wall Shelf V.4 (8/25)
+- Annie's Well-Organized Shelf (0/25 via the <a href="https://store.thesims3.com/productDetail.html?productId=OFB-SIM3:18100">completely separate freebie of the same name</a>)
+- one of:
+    - DD #053: Flutterbye Wall Mirror (23/61)
+    - DD #230: Forest Curtains (23/61)
+- CYS: Animals Abound (~100/802)
+- sale: Animals Abound Playground Bed + Bath (~365/755)
+- DD #524: Wilderness Dreaming (~35/156)
+- DD #958: Ultra Lounge Teens Set (~75/441)
+- CYS: Tip Top Toddler Collection (~5/2795)
+- CYS: Kids! 2010 (~0/4950)
+</details>
+
+<a id="march-2011"></a>
+<details>
+<summary>March 2011 Compilation -- ~367 / 2862 SP (87% off)</summary>
+
+- DD #877: Botanists Nightmare (22/46)
+- DD #872: Futureshock Living (~345/429)
+- DD #020: March 2011 Compilation (~0/1200)
+</details>
+
 <a id="march-2013"></a>
 <details>
 <summary>March 2013 Compilation -- ~1483 / 3218 SP (54% off)</summary>
@@ -74,7 +134,7 @@ If you still would rather have fewer purchases to keep track of, the following i
 - DD #477: Ancient Warriors (9/29)
 - DD #908: Flowered Crown (60/81)
 - DD #345: Live, Laugh, Love (~465/728 -- also DD #784)
-- CYS: March 2013 Compilation (915/3218)
+- CYS: March 2013 Compilation (~915/3218)
 
 The two Premium Content (PC) items from *Le Cinema Plumbob* have been known to show up in *Make Me an Offer* and owning any of those can help bring down the CYS of *March 2013 Compilation*. Combining both of the *Cinema* PC items with *Live, Laugh, Love* as mapped above would bring the compilation's CYS to **~220 SP**, making the total cost ~788 SP plus whatever you paid for the PC.
 </details>
@@ -93,7 +153,41 @@ The two Premium Content (PC) items from *Le Cinema Plumbob* have been known to s
     - also works for DD #454 (0/700), #395 (0/1232), and #436 (0/1316)
 </details>
 
+<a id="tip-top-toddler"></a>
+<details>
+<summary>Tip Top Toddler Collection -- 382 / 2795 SP (86% off)</summary>
+
+Through the *Animals Abound Cascade* it is possible to obtain this compilation for only **382 SP** -- a whopping *86% savings*.
+
+Without the cascade, the cheapest path to owning this compilation comes to **~704 SP** (75% off).
+
+> ## Didn't Get the Cascade?
+> If you try for the cascade and come to own *Animals Abound Playground - Outdoor Fun* but fail to trigger it, you'll still follow the below path but skip DD #293 and have a CYS for *Tip Top Toddler* of ~0, resulting in a total cost of **~692 SP** (75% off).
+
+- DD #174: Anna's Living Chair (32/90)
+- DD #293: Fuzzy Friends Lamp Post (7/25)
+- DD #349: Playground High Chair (30/83)
+- DD #387: Playground Toy Chest (44/99)
+- DD #421: Peter's Safari Mobile (7/25)
+- DD #508: Playground Dresser (40/68)
+- DD #523: Banana Jeff's Wall Mirror (19/75)
+- DD #581: The Happy Elephant (10/25)
+- DD #700: Very Beary Towel Holder (10/25)
+- CYS: Animals Abound (~100/802)
+- sale: Animals Abound Playground Bed + Bath (~365/755)
+- DD #524: Wilderness Dreaming (~35/156)
+- CYS: Tip Top Toddler Collection (~5/2795)
+</details>
+
 *To do...*
+
+<!--
+<a id="xxx"></a>
+<details>
+<summary>xxx -- ~xxx / xxx SP (xx% off)</summary>
+
+</details>
+-->
 
 - April 2011 Compilation
 - April 2012 Compilation Set
@@ -107,20 +201,16 @@ The two Premium Content (PC) items from *Le Cinema Plumbob* have been known to s
 - February 2011 Compilation
 - Fortune's Folly Compilation
 - Fun for Kids of All Ages Compilation
-- Go All In Compilation
 - January 2012 Compilation
 - January 2013 Compilation
 - July 2011 Compilation
 - June 2011 Compilation Set
-- Kids! 2010
 - Make a Wish Compilation
-- March 2011 Compilation
 - May 2011 Compilation Set
 - No Tricks, Just Treats Costume Compilation
 - November 2011 Compilation
 - October 2011 Compilation
 - September 2011 Compilation
-- Tip Top Toddler Collection
 - Ultra Lounge 2010
 - Up the Ante Compilation
 
@@ -137,6 +227,17 @@ These are all the sets that contain at least 1 smaller set which are *not* label
     - also works for DD #551 (0/588), #576 (0/400), and #689 (0/340)
 </details>
 
+<a id="animals-abound"></a>
+<details>
+<summary>Animals Abound -- ~184 / 802 SP (77% off)</summary>
+
+- DD #174: Anna's Living Chair (32/90)
+- DD #421: Peter's Safari Mobile (7/25)
+- DD #524: Wilderness Dreaming (~35/156)
+- DD #581: The Happy Elephant (10/25)
+- CYS: Animals Abound (~100/802)
+</details>
+
 <a id="vaindenburger-combo"></a>
 <details>
 <summary>Club Vaindenburger Relaxation (Den + Study) -- ~160 / 891 SP (82% off)</summary>
@@ -147,14 +248,63 @@ These are all the sets that contain at least 1 smaller set which are *not* label
 - DD #790: Club Vaindenburger Relaxation (Den + Study) (~105/234)
 </details>
 
+<a id="faire-folk-furnish"></a>
+<details>
+<summary>Faire Folk Furnishings -- ~348 / 653 SP (64% off)</summary>
+
+Through [*Faire Folk Furnishings + Attire*](#faire-folk-furnish-attire) this set can be obtained for 348 SP.
+
+If you really don't want *Faire Folk Furnishings + Attire* and only want this set, your cheapest path will be to make the following purchases totaling **~450 SP** (31% off)
+
+- DD #728: Faire Table Lamp (14/25)
+- DD #818: Fantasy World Tree (11/27)
+- CYS: Faire Folk Den (~345/433)
+- CYS: Faire Folk Furnishings (~80/653)
+</details>
+
+<a id="faire-folk-furnish-attire"></a>
+<details>
+<summary>Faire Folk Furnishings + Attire -- ~348 / 1467 SP (76% off)</summary>
+
+- DD #636: Fairytale (26/42)
+- DD #696: Petals (29/38)
+- DD #728: Faire Table Lamp (14/25)
+- DD #764: Fairyfly (23/50)
+- DD #818: Fantasy World Tree (11/27)
+- DD #093: Faire Folk Attire (~160/310)
+- DD #726: Faire Folk Furnishings + Attire (~85/954)
+</details>
+
 <a id="front-row-combo"></a>
 <details>
-<summary>Front Row Center Bedroom + Wretched Threads -- ~73 / 891 SP (95% off)</summary>
+<summary>Front Row Center Bedroom + Wretched Threads -- 73 / 891 SP (95% off)</summary>
 
 - DD #760: You Spin My Time (7/25)
 - DD #807: Hit The Bookshelf (31/75)
 - DD #250: Front Row Center Bedroom (10/113)
-- DD #375: Front Row Center Bedroom + Wretched Threads (~25/608)
+- DD #375: Front Row Center Bedroom + Wretched Threads (25/608)
+</details>
+
+<a id="full-hewnsman"></a>
+<details>
+<summary>Full Hewnsman Set -- ~306 / 1980 SP (85% off)</summary>
+
+- DD #147: Chesapeake Bay Bay Window (44/99)
+- DD #899: The Longest Table (34/61)
+- DD #070: Hewnsman Dining Room Set (~40/206)
+- (cheapest item from Hewnsman Outdoor Set) (28/28)
+    - Off-Fence
+    - Off-Fence Gate
+    - Manor Fence
+- DD #463: Hewnsman Outdoor Set (~135/180)
+- DD #903: Full Hewnsman Set (~25/980)
+
+If you would rather have fewer deals to keep track of, the following is a shorter path that is slightly more expensive:
+
+**Full Hewnsman Set** -- ~341 / 1980 (83% off)
+- DD #894: Eleganza Drapes (41/75)
+- DD #382: Hewnsman Living Room Set (~300/410)
+- DD #903: Full Hewnsman Set (~0/980)
 </details>
 
 <a id="full-regal"></a>
@@ -166,10 +316,10 @@ These are all the sets that contain at least 1 smaller set which are *not* label
 - DD #859: F.L. Dining Table (29/48)
 - DD #976: Retronator Stove (32/70)
 - DD #105: Regal Living Kitchen Set (~0/126)
-- DD #753: Regal Living Dining Room Set (~25/185 -- after *Regal Living Kitchen Set*, ~65 before)
+- DD #753: Regal Living Dining Room Set (25/185 -- after *Regal Living Kitchen Set*, ~65 before)
 - DD #808: Full Regal Living Set (~5/528)
 
-If you finish *Dining Room* before *Kitchen* then the final cost of *Full Regal Living Set* ends up **191 SP** (86% off).
+If you finish *Dining Room* before *Kitchen* then the final cost of *Full Regal Living Set* ends up **~191 SP** (86% off).
 </details>
 
 <a id="full-storybook"></a>
@@ -192,13 +342,27 @@ If you finish *Dining Room* before *Kitchen* then the final cost of *Full Regal 
 
 <a id="50s-combo"></a>
 <details>
-<summary>I Heart the 50's -- ~71 / 1000 SP (93% off)</summary>
+<summary>I Heart the 50's -- 71 / 1000 SP (93% off)</summary>
 
 - DD #151: Classy Chassis Dining Chair (20/75)
 - DD #441: Hot Rod Table (29/75)
 - DD #583: Souped Up Napkin Holder (7/25)
 - DD #521: Hogan's Deep-Fried Diner Starter Kit (15/192)
-- DD #361: I Heart The 50's (~0/540)
+- DD #361: I Heart The 50's (0/540)
+</details>
+
+<a id="indulgent-loungewear"></a>
+<details>
+<summary>Indulgent Living + Luxe Loungewear -- ~601 / 1635 SP (63% off)</summary>
+
+- DD #023: Neapolitan Underclothes (32/68)
+- DD #067: Mens Pajama Top (35/61)
+- DD #594: Ornate Chair (40/81)
+- DD #666: Decorative Curtains (24/75)
+- DD #741: Marvelous Mirror (23/75)
+- DD #838: Feathered Table Sculpture (7/28)
+- DD #724: Indulgent Living (~45/310)
+- CYS: Indulgent Living + Luxe Loungewear (~395/1635)
 </details>
 
 <a id="cambodia-combo"></a>
@@ -244,6 +408,41 @@ After finishing this set, you may want to grab [May 2012 Compilation Set](#may-2
 - CYS: New Year, New Kitchen! (~0/1053)
 </details>
 
+<a id="oh-my-goth"></a>
+<details>
+<summary>Oh My Goth! Compilation -- ~470 / 2071 SP (77% off)</summary>
+
+The cheapest paths to owning *Oh My Goth!* all go through the *Gothic Glamour- Living Room and Home Office Collection* and *Gothique Living Room*. Whether or not you're willing to get some other items not from this compilation determines how much you'll have to spend.
+
+If you want the absolute cheapest path, you will be getting the *Gothic Glamour* items through the best path for *May 2012 Compilation Set*, which goes through the *Kingdom of Cambodia Bedroom and Bathroom Collection* as follows:
+
+- DD #267: Kingdom of Cambodia Bedroom- Ikat Lattice Cambodian Rug (33/61)
+- DD #482: Kingdom of Cambodia Bathroom- The Royal Treatment Towel Rack (7/25)
+- DD #544: Kingdom of Cambodia Bathroom- Bou Sra Waterfall Shower (40/62)
+- DD #651: Kingdom of Cambodia Bathroom- Walk the Path Rug (30/45)
+- DD #789: Kingdom of Cambodia Bathroom- Self Reflection Wall Mirror (19/89)
+- DD #509: Kingdom of Cambodia Bedroom and Bathroom Collection (125/420)
+- DD #751: May 2012 Compilation Set (0/1540)
+    - also works for DD #454 (0/700), #395 (0/1232), and #436 (0/1316)
+- DD #881: Gothique Flower Vase (11/13)
+- CYS: Gothique Living Room (~205/240)
+- CYS: Oh My Goth! Compilation (~0/2071)
+
+If you want to avoid the Cambodia items, your cheapest path will be to make the following purchases totaling **~515 SP** (75% off)
+
+- DD #270: Gothic Glamour Living Room- Aichmophobia Despair Sofa (48/99)
+- DD #731: Gothic Glamour Home Office- Hyelophobia Horror Desk (31/81)
+- DD #820: Gothic Glamour Living Room- Panophobia Panic End Table (22/41)
+- DD #842: Gothic Glamour Living Room- Aichmophobia Despair Loveseat (53/81)
+- DD #881: Gothique Flower Vase (11/13)
+- DD #931: Gothic Glamour Living Room- Ergophobic's Dire Desk (36/99)
+- DD #941: Gothic Glamour Living Room- Botanophobic's Nemesis Sculpture (7/25)
+- CYS: Gothique Living Room (~205/240)
+- CYS: Oh My Goth! Compilation (~0/2071)
+
+Even if you follow this non-Cambodia path, owning the *Gothic Glamour* sets gives you enough to grab *Technophobe No More* for free at any time as well as enough to grab *May 2012* for free on any of its Daily Deal appearances.
+</details>
+
 <a id="romanza-full"></a>
 <details>
 <summary>Romanza Ceremony, Reception + Attire -- ~237 / 1160 SP (80% off)</summary>
@@ -258,7 +457,7 @@ After finishing this set, you may want to grab [May 2012 Compilation Set](#may-2
 - DD #837: Floral Fruits (10/19)
 - DD #662: Romanza Ceremony, Reception + Attire (~95/336)
 
-While the above is the absolute cheapest way to get this set using DDs, an alternate path does exist that has *2 fewer purchases* only costs *1 SP more*:
+While the above is the absolute cheapest way to get this set using DDs, an alternate path does exist which has *2 fewer purchases* that only costs *1 SP more*:
 
 **Romanza Ceremony, Reception + Attire** -- ~238/1160 SP (79% off)
 - DD #153: Wall Flower (13/19)
@@ -296,13 +495,19 @@ Since *Seeing Stars* does not have CYS enabled, the cheapest way to own it is th
 
 *To do...*
 
+<!--
+<a id="xxx"></a>
+<details>
+<summary>xxx -- ~xxx / xxx SP (xx% off)</summary>
+
+</details>
+-->
+
 - Adventurous Life!
 - Animals Abound
 - Critter Comforts & Forest Bedrooms
 - Enchanted Bundle of Dark Dealings
 - Fabulous Fiesta!
-- Faire Folk Furnishings (Slumber + Den)
-- Faire Folk Furnishings + Attire
 - Finest Living, Finest Cooking
 - Full Bayside Set
 - Full Hewnsman Set
@@ -315,7 +520,6 @@ Since *Seeing Stars* does not have CYS enabled, the cheapest way to own it is th
 - Haute Hacienda Kitchen and Dining Room Compilation
 - India Inspirations Collection
 - India Inspirations Living and Bedroom Collection
-- Indulgent Living + Luxe Loungewear
 - Jazz Age Living Room + Jazz Age Wear
 - Killer Classics
 - Le Cirque Celebration!
@@ -324,7 +528,6 @@ Since *Seeing Stars* does not have CYS enabled, the cheapest way to own it is th
 - Mid-Century Modern Bed and Bath Set
 - More Magic!
 - Morocco Mystique + Cante Captivating
-- Oh My Goth! Compilation
 - Once Upon a Time Cottage
 - Technophobe No More
 - The Final Frontier Set
@@ -334,10 +537,44 @@ Since *Seeing Stars* does not have CYS enabled, the cheapest way to own it is th
 
 
 ## Featured Looks
+<a id="eloquently-eclectic"></a>
+<details>
+<summary>Eloquently Eclectic Collection -- ~132 / 1895 SP (93% off)</summary>
+
+Path 1: ~132/1895 (~93% off)
+- DD #080: Plants in Glass (8/31)
+- DD #212: Ideal of Emptiness Table (44/133)
+- DD #332: Harmonious Trio Floor Baskets (35/121)
+- DD #433: Zen Garden Lamp (7/31)
+- DD #468: Contented Sighs (7/31)
+- DD #661: No Nonsense Desk (26/121)
+- DD #059: Eloquently Eclectic Collection (~5/474)
+
+Path 2: 165 / 1895 (~91% off)
+- DD #080: Plants in Glass (8/31)
+- DD #468: Contented Sighs (7/31)
+- DD #546: Chun Co. Teppenyaki Grill (150/552)
+- DD #489: Itadakimasu: Japanese Inspired Dining (0/490)
+- DD #059: Eloquently Eclectic Collection (~0/474)
+
+Path 3: 176 / 1895 (~91% off)
+- DD #546: Chun Co. Teppenyaki Grill (150/552)
+- DD #489: Itadakimasu: Japanese Inspired Dining (0/490)
+- DD #661: No Nonsense Desk (26/121)
+- DD #059: Eloquently Eclectic Collection (~0/474)
+</details>
+
 *To do...*
 
+<!--
+<a id="xxx"></a>
+<details>
+<summary>xxx -- ~xxx / xxx SP (xx% off)</summary>
+
+</details>
+-->
+
 - Charmingly Simple Kitchen Collection
-- Eloquently Eclectic Collection
 - Quaint Cottage Collection
 - Sandy Shoals Sea Shanty
 - The Gentlemen's Lounge Collection
@@ -404,14 +641,14 @@ Without the cascade, your cheapest path towards *Playground Bed + Bath* will mak
 </details>
 
 <details>
-<summary>BahHaus -- ~196 / 1350 SP (85% off)</summary>
+<summary>BahHaus -- 196 / 1350 SP (85% off)</summary>
 
 - DD #144: La-Di-Da Windows by BahHaus (38/100)
 - DD #226: Taintless Window by BahHaus (28/100)
 - DD #405: Window to the Soul by BahHaus (52/100)
 - DD #893: BahHaus Immaculate Window (31/100)
 - DD #960: BahHaus' Boxy Window (37/100)
-- DD #204: BahHaus (~10/513)
+- DD #204: BahHaus (10/513)
 </details>
 
 <details>
@@ -716,7 +953,11 @@ Without the cascade, your cheapest path towards *Critter Comforts* will make the
 </details>
 
 <details>
-<summary>Faire Folk Den -- ~370 / 433 SP (15% off)</summary>
+<summary>Faire Folk Den -- ~348 / 433 SP (20% off)</summary>
+
+Through [Faire Folk Furnishings + Attire](#faire-folk-furnish-attire) this set can be obtained for ~348 SP.
+
+If you really don't want the full *Faire Folk Furnishings + Attire* set and only want this set, your cheapest path will be to make the following purchases totaling **~370 SP** (15% off)
 
 - DD #728: Faire Table Lamp (14/25)
 - DD #818: Fantasy World Tree (11/27)
@@ -789,12 +1030,12 @@ Without the cascade, your cheapest path towards *Forest Bedroom* will make the f
 </details>
 
 <details>
-<summary>Frontier Finds Kitchen and Dining -- ~85 / 561 SP (85% off)</summary>
+<summary>Frontier Finds Kitchen and Dining -- 85 / 561 SP (85% off)</summary>
 
 - DD #120: Pan of Plants Sculpture (10/31)
 - DD #568: Kitchen Cage Hutch (9/33)
 - DD #637: Grandmother's Cooktop (51/108)
-- DD #914: Frontier Finds Kitchen and Dining (~15/187)
+- DD #914: Frontier Finds Kitchen and Dining (15/187)
 </details>
 
 <details>
@@ -825,7 +1066,9 @@ Without the cascade, your cheapest path towards *Forest Bedroom* will make the f
 <summary>Futureshock Living -- ~367 / 1072 SP (66% off)</summary>
 
 - DD #877: Botanists Nightmare (22/46)
-- DD #872: Futureshock Living (~245/429)
+- DD #872: Futureshock Living (~345/429)
+
+After finishing this set, you may want to grab [March 2011 Compilation](#march-2011) *for free* when you next see it on the Daily Deal rotation.
 </details>
 
 <details>
@@ -953,7 +1196,11 @@ If you really don't want *May 2012 Compilation Set* and only want this set, your
 </details>
 
 <details>
-<summary>Hewnsman Bedroom Set -- ~839 / 1018 SP (18% off)</summary>
+<summary>Hewnsman Bedroom Set -- ~306 / 1018 SP (70% off)</summary>
+
+Through [Full Hewnsman Set](#full-hewnsman) this set can be obtained for ~306 SP.
+
+If you really don't want *Full Hewnsman Set* and only want this set, your cheapest path will be to make the following purchases totaling **~839 SP** (18% off)
 
 - DD #491: Infinite Curtains (26/61)
 - DD #639: Mother Ann Double Bed (28/81)
@@ -969,7 +1216,11 @@ If you really don't want *May 2012 Compilation Set* and only want this set, your
 </details>
 
 <details>
-<summary>Hewnsman Living Room Set -- ~341 / 1073 SP (68% off)</summary>
+<summary>Hewnsman Living Room Set -- ~306 / 1073 SP (71% off)</summary>
+
+Through [Full Hewnsman Set](#full-hewnsman) this set can be obtained for ~306 SP.
+
+If you really don't want *Full Hewnsman Set* and only want this set, your cheapest path will be to make the following purchases totaling **~341 SP** (68% off)
 
 - DD #894: Eleganza Drapes (41/75)
 - DD #382: Hewnsman Living Room Set (~300/410)
@@ -1148,10 +1399,10 @@ There are multiple options to owning Island Villa cheap, differing from each oth
 </details>
 
 <details>
-<summary>Jet Set -- ~169 / 675 SP (75% off)</summary>
+<summary>Jet Set -- 169 / 675 SP (75% off)</summary>
 
 - DD #804: Business on the Top (34/75)
-- DD #522: Jet Set (~135/223)
+- DD #522: Jet Set (135/223)
 </details>
 
 <details>
@@ -1226,7 +1477,7 @@ If you really don't want *Man Cave Compilation* and only want this set, your che
 <details>
 <summary>Life's a Beach (Swim) -- ~227 / 1250 SP (73% off)</summary>
 
-Through [Sun, Surf & Sand (Swim + Sleep)](#sun-surf-sand) this set can be obtained for 227 SP.
+Through [Sun, Surf & Sand (Swim + Sleep)](#sun-surf-sand) this set can be obtained for ~227 SP.
 
 If you really don't want *Sun, Surf & Sand (Swim + Sleep)* and only want this set, your cheapest path will be to make the following purchases totaling **~566 SP** (32% off)
 
@@ -1292,19 +1543,19 @@ If you really don't want *Sun, Surf & Sand (Swim + Sleep)* and only want this se
 </details>
 
 <details>
-<summary>Luxe Loungewear -- ~712 / 851 SP (16% off)</summary>
+<summary>Luxe Loungewear -- 712 / 851 SP (16% off)</summary>
 
 - DD #023: Neapolitan Underclothes (32/68)
 - DD #067: Mens Pajama Top (35/61)
-- CYS: Luxe Loungewear (~645/851)
+- CYS: Luxe Loungewear (645/851)
 </details>
 
 <details>
-<summary>Luxury Resort Attire -- ~532 / 1337 SP (60% off)</summary>
+<summary>Luxury Resort Attire -- 532 / 1337 SP (60% off)</summary>
 
 - DD #096: Lacey Retreat Romper (27/75)
 - DD #284: Sweeter Than Flowers (30/90)
-- DD #210: Luxury Resort Attire (~475/693)
+- DD #210: Luxury Resort Attire (475/693)
 </details>
 
 <details>
@@ -1395,7 +1646,7 @@ If you really don't want *A Mid-Century Modern Trailblazer Set* and only want th
 </details>
 
 <details>
-<summary>Muse Luxury -- ~268 / 265 SP (27% off)</summary>
+<summary>Muse Luxury -- ~268 / 365 SP (27% off)</summary>
 
 - DD #136: Athena's Olive Tree (19/58)
 - DD #356: Demeter's End Table (14/41)
@@ -1448,11 +1699,11 @@ If you really don't want *A Mid-Century Modern Trailblazer Set* and only want th
 </details>
 
 <details>
-<summary>Panda & Friends -- 382 / 486 SP (21% off)</summary>
+<summary>Panda & Friends -- ~184 / 486 SP (62% off)</summary>
 
-Through the [*Animals Abound cascade*](#animals-abound-cascade) this set can be obtained for 382 SP.
+Through the [Animals Abound](#animals-abound) this set can be obtained for ~184 SP.
 
-Without the cascade, your cheapest path towards *Panda & Friends* will make the following purchases totaling **~425 SP** (13% off)
+If you really don't want *Animals Abound* and only want this set, your cheapest path towards *Panda & Friends* will make the following purchases totaling **~425 SP** (13% off)
 
 - DD #581: The Happy Elephant (10/25)
 - CYS: Panda & Friends (~415/486)
@@ -1489,9 +1740,9 @@ Without the cascade, your cheapest path towards *Panda & Friends* will make the 
 </details>
 
 <details>
-<summary>Rebel Just Because -- ~71 / 800 SP (91% off)</summary>
+<summary>Rebel Just Because -- 71 / 800 SP (91% off)</summary>
 
-Through [I Heart The 50's](#50s-combo) this set can be obtained for ~71 SP.
+Through [I Heart The 50's](#50s-combo) this set can be obtained for 71 SP.
 
 If you really don't want *I Heart The 50's* and only want this set, your cheapest path will be to make the following purchases totaling **~124 SP** (85% off)
 
@@ -1533,11 +1784,11 @@ If you really don't want *Full Regal Living Set* and only want this set, your ch
 </details>
 
 <details>
-<summary>Regal Living Kitchen Set -- ~67 / 238 SP (72% off)</summary>
+<summary>Regal Living Kitchen Set -- 67 / 238 SP (72% off)</summary>
 
 - DD #314: Window of All-Knowing (35/57)
 - DD #976: Retronator Stove (32/70)
-- DD #105: Regal Living Kitchen Set (~0/126)
+- DD #105: Regal Living Kitchen Set (0/126)
 </details>
 
 <details>
@@ -1605,7 +1856,7 @@ Since *Show Stopping Styles Collection* does not have CYS enabled, the cheapest 
 
 - DD #330: Show Stopping Styles Collection (555/1573)
 
-It is worth noting that if you think you might ever be interested in *The Hypnotizer* PC item then it is better to go for [Seeing Stars](#seeing-stars) instead. This set plus the *Hypnotizer* come to 895 SP (555 + 340) while *Seeing Stars* is available for as low as 571 SP.
+It is worth noting that if you think you might ever be interested in *The Hypnotizer* PC item then it is better to go for [Seeing Stars](#seeing-stars) instead. *Show Stopping Styles* plus the *Hypnotizer* comes to 895 SP (555 + 340) while *Seeing Stars* is available for as low as 571 SP.
 </details>
 
 <details>
@@ -1657,17 +1908,17 @@ If you really don't want *New Year, New Kitchen!* and only want this set, your c
 </details>
 
 <details>
-<summary>Storybook Bathroom Set -- ~39 / 228 SP (83% off)</summary>
+<summary>Storybook Bathroom Set -- 39 / 228 SP (83% off)</summary>
 
 - DD #026: Porcelain Tub (30/54)
 - DD #560: Towel Drying Stand (9/25)
-- DD #135: Storybook Bathroom Set (~0/78)
+- DD #135: Storybook Bathroom Set (0/78)
 </details>
 
 <details>
 <summary>Storybook Bedroom Set -- ~216 / 286 SP (24% off)</summary>
 
-The cheapest path to own *Storybook Bedroom Set* actually goes through *Storybook Bathroom Set* as follows:
+The cheapest path to own *Storybook Bedroom Set* goes through *Storybook Bathroom Set* as follows:
 
 - DD #026: Porcelain Tub (30/54)
 - DD #134: Romantique Double Bed (42/54)
@@ -1683,11 +1934,11 @@ If you do not want *Storybook Bathroom* then the cheapest path is:
 </details>
 
 <details>
-<summary>Storybook Dining Room Set -- ~98 / 239 SP (59% off)</summary>
+<summary>Storybook Dining Room Set -- 98 / 239 SP (59% off)</summary>
 
 - DD #185: Romantique Dining Chair (15/34)
 - DD #456: Larger than Life Party Table (28/41)
-- DD #193: Storybook Dining Room Set (~55/140)
+- DD #193: Storybook Dining Room Set (55/140)
 </details>
 
 <details>
@@ -1713,7 +1964,7 @@ If you want this *Living Room* set but not the *Bathroom* or *Dining Room* sets,
 - DD #946: Divine Divan (32/56)
 - CYS: Storybook Living Room Set (~625/886)
 
-Because *Storybook Living Room Set* overlaps with all the other *Storybook* sets, owning the other sets (or at least items it shares with any of them) can open up alternative cheap paths.
+Because *Storybook Living Room Set* overlaps with all of the other *Storybook* sets, owning the other sets (or at least items it shares with any of them) can open up alternative cheap paths.
 </details>
 
 <details>
@@ -1726,7 +1977,7 @@ Because *Storybook Living Room Set* overlaps with all the other *Storybook* sets
 <details>
 <summary>Street Couture - Kids and Teens -- ~202 / 475 SP (57% off)</summary>
 
-- (cheapest item of set) (x/x)
+- (cheapest item of set) (27/27)
     - Bold Buckle Boots by Shadow Love Now
     - Buckle Boots for Him by Shadow Love Now
 - DD #422: Street Couture - Kids and Teens (~175/225)
@@ -1814,7 +2065,11 @@ If you really don't want *Sun, Surf & Sand (Swim + Sleep)* and only want this se
 </details>
 
 <details>
-<summary>Through the Spy Glass Bathroom -- ~635 / 721 SP (12% off)</summary>
+<summary>Through the Spy Glass Bathroom -- ~367 / 721 SP (49% off)</summary>
+
+Through [March 2011 Compilation](#march-2011) Set this set can be obtained for ~367 SP.
+
+If you really don't want *March 2011 Compilation* and only want this set, your cheapest path will be to make the following purchases totaling **~635 SP** (12% off)
 
 - DD #050: The Queens Toilet (54/58)
 - DD #150: Caterpillar Wall Hooks (11/28)
@@ -2006,7 +2261,11 @@ Without the cascade, your cheapest path towards *Ultra Lounge Girls' Bedroom Set
 </details>
 
 <details>
-<summary>Viva Las Vegas Bedroom -- ~631 / 770 SP (18% off)</summary>
+<summary>Viva Las Vegas Bedroom -- ~413 / 770 SP (46% off)</summary>
+
+Through [Go All In Compilation](#go-all-in) this set can be obtained for ~413 SP.
+
+If you really don't want *Go All In Compilation* and only want this set, your cheapest path will be to make the following purchases totaling **~631 SP** (18% off)
 
 - DD #203: City Never Sleeps (39/68)
 - DD #558: Three Strikes Double Bed (47/99)
@@ -2018,6 +2277,8 @@ Without the cascade, your cheapest path towards *Ultra Lounge Girls' Bedroom Set
 
 - DD #431: Ace in the Palm (13/46)
 - DD #010: Viva Las Vegas Living (~400/493)
+
+After finishing this set, you may want to grab [Go All In Compilation](#go-all-in) *for free* when you next see it on DD #148 (986 SP) or DD #321 (1360 SP).
 </details>
 
 <details>
@@ -2036,7 +2297,7 @@ Without the cascade, your cheapest path towards *Ultra Lounge Girls' Bedroom Set
 
 - DD #40: Secure Sneakers (8/25)
 - DD #348: Cloud Dress (23/50)
-- DD #xxx: Wild Wears (~285/391)
+- CYS: Wild Wears (~285/391)
 </details>
 
 <details>
@@ -2060,7 +2321,7 @@ Without the cascade, your cheapest path towards *Ultra Lounge Girls' Bedroom Set
 </details>
 
 <details>
-<summary>Wretched Threads -- ~73 / 1300 SP (94% off)</summary>
+<summary>Wretched Threads -- 73 / 1300 SP (94% off)</summary>
 
 Through [Front Row Center Bedroom + Wretched Threads](#front-row-combo) this set can be obtained for 73 SP.
 
@@ -2101,7 +2362,7 @@ Venues are special sets that include a lot that can be placed in your neighborho
 - DD #390: The Now & Then Century Manor -- 494 / 1900 SP (74% off)
 - DD #343: World of Wonder Carousel Collection -- 969 / 1900 SP (49% off)
 
-[Tiny Prodigies Early Learning Center](https://store.thesims3.com/setsProductDetails.html?productId=OFB-SIM3:61770) does not appear during the Daily Deal rotation so it's not available through a sale, but it is included in the gold version of the [Aurora Skies](https://store.thesims3.com/auroraskies.html) world, which has been known to appear in **Make Me an Offer**.
+[Tiny Prodigies Early Learning Center](https://store.thesims3.com/setsProductDetails.html?productId=OFB-SIM3:61770) does not appear during the Daily Deal rotation so it's not available through a sale. The only way to get *Tiny Prodigies* at a discount is through *Make Me an Offer*, either by itself or included in the gold version of the [Aurora Skies](https://store.thesims3.com/auroraskies.html) world.
 
 The following venues are included in a set and are therefore available through that set's CYS
 
@@ -2113,9 +2374,16 @@ Through [March 2013 Compilation](#march-2013) this venue can be obtained for ~14
 If you really don't want *March 2013 Compilation* and only want this venue, your cheapest path will be to buy the *Cinema* for its regular full price of **2080 SP**.
 </details>
 
+<details>
+<summary>Regency Arcade -- ~413 / 1683 SP (75% off)</summary>
+
+Through [Go All In Compilation](#go-all-in) this venue can be obtained for ~413 SP.
+
+If you really don't want *March 2013 Compilation* and only want this venue, your cheapest path will be to buy the *Arcade* on DD #542 for **629 SP** (63% off).
+</details>
+
 *To do...*
 
-- DD #542: Regency Arcade -- 629 / 1683 SP (63% off)
 - DD #952: Stones Throw Greenhouse -- 760 / 1710 SP (56% off)
 - DD #055: The Lucky Simoleon Casino -- 532 / 1539 SP (65% off)
 
