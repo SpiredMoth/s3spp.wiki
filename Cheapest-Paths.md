@@ -21,7 +21,7 @@ This page lists the cheapest paths towards purchasing sets from The Sims 3 Store
 
 > ## Work-in-Progress
 > This list is still a **WORK IN PROGRESS!** While all of the small [Sets](#sets) have been completed, many of the [combo sets](#combo-sets) and [Compilations](#compilations) as well as all of the [Featured Looks](#featured-looks) still need to be done. As they get checked, the cheapest path(s) of smaller sets may change.
-> ?
+>
 > Since this is taking me a while to work through all the sets, I decided to release my CYS Calculator and MMaO Checker as a publicly editable spreadsheet [here](https://docs.google.com/spreadsheets/d/1IxXQsppQ9PzpfIhb-LQh3lm1J9XdPPXr1KO5gtN4K3M/edit?usp=sharing). With this spreadsheet, users can chart their own cheap path(s) to owning any set and avoid deceptively bad MMaO offers.
 
 ## Notes <!-- omit in toc -->
